@@ -1,0 +1,3 @@
+ScoreName: "Score1" Points: 19
+ScoreName: "Score2" Points: 0
+ScoreName: "Score3" Points: 14
